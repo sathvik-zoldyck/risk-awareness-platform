@@ -29,7 +29,7 @@ jobs:
       - run: npm install --no-save puppeteer-core@23.11.1
       - run: npm run build
       - run: npx firebase emulators:exec --only auth,firestore --project demo-risk-awareness "node .github/scripts/screenshots.mjs"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: screenshots
           path: screenshots-out/
